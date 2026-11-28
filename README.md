@@ -1,7 +1,9 @@
 # Problema bancario: simulación de cajas con colas M/M/1
 
-Actividad didáctica 2-M3 del curso Simulación (PREICA2602B020045), Institución Universitaria Digital de Antioquia.
-Autora: Hanna Jineth Contreras Salinas. Docente: Julián Andrés Loaiza López.
+Simulación de eventos discretos de un banco con 3 cajas: compara organizaciones de las cajas con 1023 réplicas y valida el simulador con la recurrencia de Lindley y con la teoría de colas. Resultado principal: con una sola fila compartida, la espera promedio baja de 3,35 a 0,45 minutos con los mismos recursos.
+
+Proyecto académico individual: actividad didáctica 2-M3 del curso Simulación (PREICA2602B020045), Institución Universitaria Digital de Antioquia (IU Digital).
+Autora: Hanna Salinas. Docente: Julián Andrés Loaiza López.
 
 Video de presentación: [ver en Google Drive](https://drive.google.com/file/d/1796Po7qIxjJvQvvqSymQhFK30A4_8PQX/view?usp=sharing)
 
@@ -206,3 +208,7 @@ Con la fila única (R) la espera es 0,45 min frente a 3,35 min con tres filas se
 - `resultados/figuras/`: 8 figuras a 300 dpi.
 - `resultados/Contreras_Hanna_problemaBancario.xlsx`: parámetros, datos por réplica, totales por tipo (P3), resumen, teoría vs. simulación, cálculo de réplicas, pruebas y validación.
 - `resultados/reporte.txt`: todas las cifras y las versiones usadas.
+
+## Licencia
+
+[MIT](LICENSE) © 2026 Hanna Salinas.
